@@ -1,0 +1,28 @@
+{
+  "name": "backend-trkj",
+  "version": "1.0.0",
+  "description": "REST API sederhana untuk informasi program TRKJ",
+  "type": "module",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js"
+  },
+  "keywords": [
+    "backend",
+    "nodejs",
+    "express",
+    "rest-api",
+    "trkj"
+  ],
+  "author": "Umran Eman",
+  "license": "ISC",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "@types/cors": "^2.8.19",
+    "@types/express": "^5.0.6"
+  }
+}
